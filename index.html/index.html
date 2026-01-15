@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Three Div Layout</title>
+
+<style>
+  .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    background: #f2f2f2;
+    padding: 10px;
+  }
+
+  .left, .center, .right {
+    width: 30%;
+    padding: 10px;
+  }
+
+  .left {
+    text-align: left;
+    background: lightblue;
+  }
+
+  .center {
+    text-align: center;
+    background: green;
+  }
+
+  .right {
+    text-align: right;
+    background: lightcoral;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <div class="left">Left</div>
+  <div class="center">Center</div>
+  <div class="right">Right</div>
+</div>
+
+</body>
+</html>
